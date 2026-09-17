@@ -155,9 +155,7 @@ a Video of Demonstration and Explanation had been recorded for
 * Protected Paths,
 * demonstration of actual speed response, 
 * Mirrored paths and Protecting them,
-* And the test was Ran until my CPU began to Thermal Throttle when it reached 95 Celsius the Test reached about 55Million Operations done anyway more than enough Proof 
-The Video will be edited and Published on my [YT Channel](https://www.youtube.com/@Salah-Code-Lab)<br>
-there is no Schedule only when it is ready it will be published because i don't promise anything
+* And the test was Ran until my CPU began to Thermal Throttle when it reached 95 Celsius the Test reached about 55Million Operations done
 
 
 > some parts had been removed because i felt they were marketing i hate that i don't love that attitude so take it if you will RegFilter responds in the Single Digits in Microseconds
