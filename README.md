@@ -1,4 +1,3 @@
-
 ## QoL fixes: (Published)
 * ChkInt had been Enhanced to a better version
 * Fixed The Recursive Protections and it works again
@@ -132,7 +131,7 @@ oh, i almost forgot the build is the Default with the Updated QoL
 
 Now when the driver was tested i ran well more than 217 Million Operations they include Write And Deletions<br>
 Stability Shouldn't be an issue considering that Normally the OS does Maybe Hundreds of thousands in a day<br>
-so to out buffer the 217 Million you'd need Months unless if there was something that would act abnormally and i didn't account for it<br>
+so to out buffer the 217 Million you'd need Months unless if there was something that would act abnormally and I didn't account for it<br>
 as i said before i am not Megamind or Superman to account for every single possible Edge case in the World<br>
 Over ~60% increase in Response time than the old version of the driver<br>
 
@@ -150,12 +149,11 @@ This was tested on a custom executable that writes constantly with 128 threads (
 about the 140k Max ops per second just Note
 Results can differ from It will so take it as you will 
 you may achieve it or you may achieve 120k or 110k or even 100k 
-to me that happened multiple times 140k is just the best i had personally seen
-a Video of Demonstration and Explanation had been recorded for 
-* Protected Paths,
-* demonstration of actual speed response, 
-* Mirrored paths and Protecting them,
-* And the test was Ran until my CPU began to Thermal Throttle when it reached 95 Celsius the Test reached about 55Million Operations done
+to me that happened multiple times 140k is just the best I had personally seen
+
+> as for the video, I didn't have enough time to edit it, and I don't know how to present it effectively. 
+
+> and for now I cannot comeback just yet, because there are other personal things that are in the way.
 
 
 > some parts had been removed because i felt they were marketing i hate that i don't love that attitude so take it if you will RegFilter responds in the Single Digits in Microseconds
